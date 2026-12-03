@@ -10,7 +10,7 @@ I'm a Computer Science graduate with an interest in software quality, accessibil
 
 I enjoy exploring technology, learning new tools, solving problems, and understanding how applications work from a user's perspective. My experience includes manual testing and accessibility testing of web applications, with a focus on identifying usability and accessibility issues.
 
-I'm continuously improving my testing skills and working towards becoming an **SDET**.
+I'm continuously improving my testing skills .
 
 ---
 
