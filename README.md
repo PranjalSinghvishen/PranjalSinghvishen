@@ -1,7 +1,7 @@
 # Hi, I'm Pranjal Singh 👋
 <div>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Software+QA+Engineer+%F0%9F%A7%AA;Manual+%26+Accessibility+Testing;API+Testing+%7C+Test+Automation;Aspiring+SDET+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Software+QA+Engineer+%F0%9F%A7%AA;Manual+%26+Accessibility+Testing;API+Testing+%7C+Test+Automation+%F0%9F%9A%80" />
 
 
 ### QA Engineer | Accessibility Testing | Manual Testing | API Testing
